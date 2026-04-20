@@ -1,0 +1,6 @@
+Migrations Commands:
+Add-Migration MIGRATIONNAME -Project DataAccess -StartupProject StockApiGTC
+Update-Database
+
+Environment Variables:
+STOCK_TRADING_DB_CONNECTION="Server=<YOUR_SERVER>;Database=GTC;Trusted_Connection=True;Integrated Security=True;TrustServerCertificate=True"

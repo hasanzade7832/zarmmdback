@@ -1,0 +1,10 @@
+Handshake - {"protocol":"json","version":1}
+
+Invocation - {"arguments":["Param1","Param2"],"target":"SendMessage","type":1}
+
+Argument Example - {"arguments":["166ab58d-8523-4357-220f-08dcf8008793"],"target":"GetFirtPageData","type":1}
+
+Argument Example - {"target":"InitializeConnection","type":1,"arguments":["eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiIxNjZhYjU4ZC04NTIzLTQzNTctMjIwZi0wOGRjZjgwMDg3OTMiLCJ1bmlxdWVfbmFtZSI6IjA5MTAwNTU2MDkyIiwibmJmIjoxNzMwODc4NTIwLCJleHAiOjE3MzA4ODYzMjAsImlhdCI6MTczMDg3ODUyMCwiaXNzIjoiWW91ckFQSSIsImF1ZCI6IllvdXJBUElVc2VycyJ9.EsbqMBpxDPv3fp0_433W_SgM3zVbXTUsCo8O_LJGHdc"]}
+
+
+{"arguments":["eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiJiYTNjNWVhZS01YzZiLTRhNzUtYmFkMi0wOGRjZjgxY2ZkZDIiLCJ1bmlxdWVfbmFtZSI6IjA5MTIxMTExMTExIiwibmJmIjoxNzMwODgzMjk3LCJleHAiOjE3MzA4OTEwOTcsImlhdCI6MTczMDg4MzI5NywiaXNzIjoiWW91ckFQSSIsImF1ZCI6IllvdXJBUElVc2VycyJ9.hIWK_CcAtUcvDYrK_UulFXJ9YSpLTcSUobW9e8ENOVM", "DC533A43-A71F-4B2C-C05C-08DD176A80FD", ["A test text"]],"target":"GetFirtPageData","type":1}
